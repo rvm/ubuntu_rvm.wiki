@@ -56,7 +56,7 @@ Inside the `ubuntu_rvm` folder run:
 
 ```term
 version=`cat VERSION`
-dh_make -s --indep --createorig --yes -c apache -p rvm_$version
+dh_make --indep --createorig --yes -c apache -p rvm_$version
 debuild -S -sa
 ```
 

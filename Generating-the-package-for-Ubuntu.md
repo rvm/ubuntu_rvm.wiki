@@ -48,7 +48,7 @@ Using any text editor, update the `VERSION` file in the `ubuntu_rvm` folder. Thi
 
 ## 6. Update the changelog
 
-Using any text editor, update the `debian/changelog` file to bump package version using the new RVM version.
+Run `dch -i` to bump the version in `debian/changelog`. For the version, add an additional number to identify the package build version. Example: if RVM version is `1.29.9`, first package build will be `1.29.9-1`.
 
 ## 7. Generate the .source file
 
